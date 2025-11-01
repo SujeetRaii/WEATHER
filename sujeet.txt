@@ -1,0 +1,3 @@
+
+
+https://api.openweathermap.org/data/2.5/weather?q=germany&appid=fa1ae6c6bede9bc0f77e60ea8bd786fe
